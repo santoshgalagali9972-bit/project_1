@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Guru Basav Kirani Store • Ghatanatti, Athani Taluk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Info Strip -->
+    <div class="top-strip">
+      <div class="container top-strip-inner">
+        <div class="strip-left">
+          <span class="pulse-dot"></span>
+          <span>Open Today: <strong>6:30 AM – 9:30 PM</strong> • Ghatanatti Village, Athani Taluk, Belagavi (591248)</span>
+        </div>
+        <div class="strip-right">
+          <span>Ghatanatti • Athani Taluk</span>
+          <span>•</span>
+          <span>UPI / PhonePe / Cash Accepted</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AUTH GATE VIEW (Shown first until user logs in or registers) -->
+    <section id="authGateView" class="auth-gate">
+      <div class="container auth-grid">
+        <div class="auth-intro">
+          <div class="brand auth-brand">
+            <div class="brand-logo" aria-hidden="true">🪔</div>
+            <div class="brand-text">
+              <h1>Shree Guru Basav Kirani Store</h1>
+              <p class="brand-sub">
+                <span class="kannada-sub">ಶ್ರೀ ಗುರು ಬಸವ ಕಿರಾಣಿ ಸ್ಟೋರ್</span>
+                <span class="sep">•</span>
+                <span>Ghatanatti, Athani Taluk</span>
+              </p>
+            </div>
+          </div>
+
+          <h2>Welcome to Your Village Digital Kirana &amp; Seva Point</h2>
+          <p class="auth-lead">
+            Create your customer account or sign in to order daily groceries, student stationery, Xerox &amp; color/B&amp;W prints, passport size photos, and mobile/DTH/HESCOM recharges — and view your personal bills &amp; receipts anytime.
+          </p>
+
+          <div class="store-photo-frame">
+            <img src="/images/store-front.jpg" alt="Shree Guru Basav Kirani Store, Ghatanatti" class="store-photo-img" />
+            <div class="store-photo-caption">Shree Guru Basav Kirani Store • Ghatanatti, Athani Taluk</div>
+          </div>
+
+          <div class="auth-highlights">
+            <div class="auth-highlight-item">🛒 <strong>Family Groceries:</strong> Sugar, Washing Powder, Soaps, Rice, Oil</div>
+            <div class="auth-highlight-item">🎓 <strong>Student Items:</strong> Notebooks, Pens, Geometry Box, Files</div>
+            <div class="auth-highlight-item">🖨️ <strong>Print Studio:</strong> Xerox, Color/B&amp;W Print &amp; Passport Photos</div>
+            <div class="auth-highlight-item">⚡ <strong>All Recharges:</strong> Jio, Airtel, Vi, DTH, HESCOM &amp; FASTag</div>
+          </div>
+        </div>
+
+        <!-- Customer Register / Login Card (Default public entry) -->
+        <div class="card auth-card" id="customerAuthCard">
+          <div class="auth-tabs auth-tabs-2" role="tablist">
+            <button type="button" class="auth-tab active" data-authtab="register">✨ Create Account</button>
+            <button type="button" class="auth-tab" data-authtab="customer-login">👤 Login</button>
+          </div>
+
+          <!-- Register Customer -->
+          <form id="registerForm" class="stack-form auth-panel">
+            <div class="auth-panel-head">
+              <h3>Create Customer Account</h3>
+              <p>Create your account once to place orders, choose your payment method, and view your bills &amp; receipts.</p>
+            </div>
+            <div class="field">
+              <label for="regName">Full Name *</label>
+              <input type="text" id="regName" placeholder="e.g., Basavaraj Patil" required />
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="regPhone">10-Digit Mobile Number *</label>
+                <input type="tel" id="regPhone" placeholder="e.g., 9845012345" required />
+              </div>
+              <div class="field">
+                <label for="regPassword">Create Password *</label>
+                <input type="password" id="regPassword" placeholder="Min 4 characters" minlength="4" required />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="regAddress">Village / Street Address *</label>
+                <input type="text" id="regAddress" value="Ghatanatti Village, Athani Taluk" required />
+              </div>
+              <div class="field">
+                <label for="regPayment">Preferred Payment Method</label>
+                <select id="regPayment">
+                  <option value="UPI / PhonePe">UPI / PhonePe</option>
+                  <option value="Google Pay">Google Pay (GPay)</option>
+                  <option value="Cash on Counter / Delivery">Cash on Counter / Delivery</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">✅ Create Account &amp; Enter Store</button>
+          </form>
+
+          <!-- Customer Login -->
+          <form id="customerLoginForm" class="stack-form auth-panel hidden">
+            <div class="auth-panel-head">
+              <h3>Sign In to Store</h3>
+              <p>Sign in with your mobile number and password to order items and view your bills &amp; receipts.</p>
+            </div>
+            <div class="field">
+              <label for="custLoginPhone">Mobile Number *</label>
+              <input type="tel" id="custLoginPhone" placeholder="10-digit mobile number" required />
+            </div>
+            <div class="field">
+              <label for="custLoginPassword">Password *</label>
+              <input type="password" id="custLoginPassword" placeholder="Enter your password" required />
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">🔓 Sign In</button>
+          </form>
+        </div>
+
+        <!-- Dedicated Owner Login Card (Shown ONLY when opening /owner) -->
+        <div class="card auth-card hidden" id="ownerAuthCard">
+          <form id="ownerLoginForm" class="stack-form auth-panel">
+            <div class="auth-panel-head">
+              <span class="eyebrow">Private Store Owner Portal</span>
+              <h3>👑 Owner Login — Alagond Galagali</h3>
+              <p>Sign in to view all customer accounts, full customer details, orders, recharges, POS billing, and stock.</p>
+            </div>
+            <div class="field">
+              <label for="ownerLoginPhone">Owner Mobile Number *</label>
+              <input type="tel" id="ownerLoginPhone" placeholder="Enter owner mobile number" required />
+            </div>
+            <div class="field">
+              <label for="ownerLoginPassword">Owner Password *</label>
+              <input type="password" id="ownerLoginPassword" placeholder="Enter owner password" required />
+            </div>
+            <button type="submit" class="btn btn-secondary btn-full">👑 Sign In to Owner Dashboard</button>
+            <a href="/" class="btn btn-ghost btn-full btn-sm">← Back to Customer Storefront Login</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTHENTICATED APPLICATION SHELL -->
+    <div id="authenticatedShell" class="hidden">
+      <!-- Main Navbar -->
+      <header class="navbar">
+        <div class="container navbar-inner">
+          <div class="brand">
+            <div class="brand-logo" aria-hidden="true">🪔</div>
+            <div class="brand-text">
+              <h1 id="storeTitle">Shree Guru Basav Kirani Store</h1>
+              <p class="brand-sub">
+                <span class="kannada-sub">ಶ್ರೀ ಗುರು ಬಸವ ಕಿರಾಣಿ ಸ್ಟೋರ್</span>
+                <span class="sep">•</span>
+                <span>Ghatanatti, Athani Taluk</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="nav-actions">
+            <div class="user-chip" id="userSessionChip"></div>
+
+            <button type="button" id="langToggleBtn" class="btn btn-ghost btn-sm" title="Toggle Kannada product labels">
+              ಕನ್ನಡ / EN
+            </button>
+
+            <div class="mode-switch hidden" id="ownerModeSwitch" role="tablist" aria-label="Owner Mode">
+              <button type="button" class="mode-btn active" data-mode="counter" id="modeCounterBtn">
+                👑 Owner Dashboard
+              </button>
+              <button type="button" class="mode-btn" data-mode="customer" id="modeCustomerBtn">
+                🛒 Store Preview
+              </button>
+            </div>
+
+            <button type="button" id="openCartBtn" class="btn btn-primary cart-trigger">
+              <span>🛍️ Basket</span>
+              <span class="cart-badge" id="cartCountBadge">0</span>
+              <span class="cart-total-chip" id="cartTotalChip">₹0</span>
+            </button>
+
+            <button type="button" id="logoutBtn" class="btn btn-outline btn-sm">
+              🚪 Logout
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- CUSTOMER STOREFRONT VIEW -->
+      <main id="customerView">
+        <!-- Hero Banner -->
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <div class="hero-pill">Village All-in-One Mart &amp; Digital Point • Ghatanatti</div>
+              <h2>Daily Groceries, Student Supplies, Xerox, Passport Photo &amp; Instant Recharges</h2>
+              <p>
+                Welcome, <strong id="heroWelcomeName">Customer</strong>! Order fresh kirana staples, school stationery, Color/B&amp;W prints, passport photos, and instant recharges — and view your personal bills &amp; receipts below.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#catalogSection" class="btn btn-primary" data-jump-tab="grocery">Shop Family Groceries</a>
+                <a href="#catalogSection" class="btn btn-secondary" data-jump-tab="student">Student Stationery</a>
+                <a href="#printSection" class="btn btn-outline">Xerox &amp; Photo Print</a>
+                <a href="#rechargeSection" class="btn btn-outline">All Recharges</a>
+              </div>
+            </div>
+
+            <div class="hero-right-col">
+              <div class="store-photo-frame hero-store-photo">
+                <img src="/images/store-front.jpg" alt="Shree Guru Basav Kirani Store Front" class="store-photo-img" />
+              </div>
+              <div class="hero-cards">
+                <div class="quick-tile" data-jump-tab="grocery">
+                  <span class="tile-icon">🛒</span>
+                  <div>
+                    <strong>Kirana &amp; Home</strong>
+                    <small>Sugar, Surf, Soap, Rice, Oil</small>
+                  </div>
+                </div>
+                <div class="quick-tile" data-jump-tab="student">
+                  <span class="tile-icon">🎒</span>
+                  <div>
+                    <strong>Students Zone</strong>
+                    <small>Notebooks, Pens, Geometry</small>
+                  </div>
+                </div>
+                <a href="#printSection" class="quick-tile">
+                  <span class="tile-icon">🖨️</span>
+                  <div>
+                    <strong>Xerox &amp; Photos</strong>
+                    <small>B/W, Color &amp; Passport Print</small>
+                  </div>
+                </a>
+                <a href="#trackSection" class="quick-tile">
+                  <span class="tile-icon">🧾</span>
+                  <div>
+                    <strong>My Bills &amp; Receipts</strong>
+                    <small>Track Orders &amp; Print Slips</small>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section Navigation Tabs -->
+        <div class="sticky-section-bar">
+          <div class="container section-bar-inner">
+            <a href="#catalogSection" class="section-pill active" data-section-link="catalogSection">🛍️ Groceries &amp; Student Items</a>
+            <a href="#printSection" class="section-pill" data-section-link="printSection">🖨️ Xerox, Print &amp; Passport Photo</a>
+            <a href="#rechargeSection" class="section-pill" data-section-link="rechargeSection">⚡ Mobile, DTH &amp; Bill Recharge</a>
+            <a href="#trackSection" class="section-pill" data-section-link="trackSection">🧾 My Orders, Bills &amp; Receipts</a>
+          </div>
+        </div>
+
+        <!-- 1. GROCERY & STUDENT CATALOG -->
+        <section id="catalogSection" class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">Kirani &amp; Stationery</span>
+                <h3>Family Groceries &amp; Student Essentials</h3>
+                <p>Fresh stock ready for counter pickup or Ghatanatti village delivery.</p>
+              </div>
+              <div class="catalog-controls">
+                <div class="search-box">
+                  <span aria-hidden="true">🔍</span>
+                  <input type="search" id="productSearchInput" placeholder="Search sugar, soap, surf, notebook, pen..." />
+                </div>
+              </div>
+            </div>
+
+            <div class="filter-bar">
+              <div class="category-tabs" id="categoryTabs">
+                <button type="button" class="cat-tab active" data-cat="all">All Items</button>
+                <button type="button" class="cat-tab" data-cat="grocery">🛒 Family Groceries</button>
+                <button type="button" class="cat-tab" data-cat="student">🎓 Student Items</button>
+              </div>
+              <div class="subcat-pills" id="subcatPills"></div>
+            </div>
+
+            <div id="productGrid" class="product-grid" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- 2. XEROX, COLOR/B&W PRINT & PASSPORT PHOTO STUDIO -->
+        <section id="printSection" class="section section-tinted">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">Digital Seva &amp; Studio</span>
+                <h3>Xerox, Color / B&amp;W Print &amp; Passport Size Photo Print</h3>
+                <p>Calculate exact print cost, attach document details, or preview your instant passport photo print sheet.</p>
+              </div>
+            </div>
+
+            <div class="print-workspace">
+              <!-- Left: Xerox & Document Print Desk -->
+              <div class="card print-desk-card">
+                <div class="card-head">
+                  <h4>🖨️ Xerox &amp; Document Print Calculator</h4>
+                  <span class="rate-chip">Xerox from ₹1.50/pg</span>
+                </div>
+
+                <form id="printJobForm" class="stack-form">
+                  <div class="service-selector" id="printServiceOptions">
+                    <label class="service-radio active">
+                      <input type="radio" name="printService" value="bw-xerox" checked />
+                      <strong>B/W Xerox</strong>
+                      <span>₹2 / page (50+ pgs: ₹1.50)</span>
+                    </label>
+                    <label class="service-radio">
+                      <input type="radio" name="printService" value="id-xerox" />
+                      <strong>ID Card Xerox</strong>
+                      <span>₹5 / card (Both sides)</span>
+                    </label>
+                    <label class="service-radio">
+                      <input type="radio" name="printService" value="bw-print" />
+                      <strong>B/W Print</strong>
+                      <span>₹3 / page (A4)</span>
+                    </label>
+                    <label class="service-radio">
+                      <input type="radio" name="printService" value="color-print" />
+                      <strong>Color Print</strong>
+                      <span>₹10 / page (A4)</span>
+                    </label>
+                    <label class="service-radio">
+                      <input type="radio" name="printService" value="color-glossy" />
+                      <strong>Glossy Color Photo</strong>
+                      <span>₹20 / page</span>
+                    </label>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="printPages">Total Pages / Cards</label>
+                      <input type="number" id="printPages" min="1" max="1000" value="10" required />
+                    </div>
+                    <div class="field">
+                      <label for="printCopies">Number of Copies / Sets</label>
+                      <input type="number" id="printCopies" min="1" max="200" value="1" required />
+                    </div>
+                  </div>
+
+                  <div class="form-row-3">
+                    <div class="field">
+                      <label for="printPaperSize">Paper Size</label>
+                      <select id="printPaperSize">
+                        <option value="A4">A4 Standard</option>
+                        <option value="Legal">Legal (+₹2/pg)</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="printSides">Print Sides</label>
+                      <select id="printSides">
+                        <option value="single">Single Side</option>
+                        <option value="double">Double Side (Back-to-Back)</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="printFinishing">Binding / Lamination</label>
+                      <select id="printFinishing">
+                        <option value="none">None / Loose</option>
+                        <option value="staple">Corner Staple (Free)</option>
+                        <option value="spiral">Spiral Binding (+₹30/set)</option>
+                        <option value="lamination">Lamination (+₹20/sheet)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="printDocName">Document Name / Student Note</label>
+                      <input type="text" id="printDocName" placeholder="e.g., PUC Physics Notes, Aadhaar Card, Resume" />
+                    </div>
+                    <div class="field">
+                      <label for="printFilePicker">Attach Reference File (Optional)</label>
+                      <input type="file" id="printFilePicker" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx" />
+                    </div>
+                  </div>
+
+                  <div class="price-summary-box">
+                    <div>
+                      <div class="summary-label">Estimated Print / Xerox Total</div>
+                      <div class="summary-breakdown" id="printBreakdownText">10 pages × 1 copy × ₹2/pg = ₹20</div>
+                    </div>
+                    <div class="summary-amount" id="printEstimateAmount">₹20</div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-full">
+                    ➕ Add Print / Xerox Job to Basket
+                  </button>
+                </form>
+              </div>
+
+              <!-- Right: Passport Photo Studio -->
+              <div class="card passport-card">
+                <div class="card-head">
+                  <h4>📸 Passport Size Photo Studio</h4>
+                  <span class="rate-chip">Ready in 5 mins</span>
+                </div>
+                <p class="muted-small">
+                  Upload a photo (or test with sample portrait) to preview an instant 3.5×4.5 cm Indian Passport / Exam photo sheet.
+                </p>
+
+                <div class="passport-controls">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="passportPhotoInput">Upload Photo</label>
+                      <input type="file" id="passportPhotoInput" accept="image/*" />
+                    </div>
+                    <div class="field">
+                      <label>&nbsp;</label>
+                      <button type="button" id="useSamplePhotoBtn" class="btn btn-outline btn-full">
+                        ✨ Load Sample Portrait
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="form-row-3">
+                    <div class="field">
+                      <label for="passportPack">Photo Pack</label>
+                      <select id="passportPack">
+                        <option value="8" data-price="50">8 Photos — ₹50</option>
+                        <option value="16" data-price="80" selected>16 Photos — ₹80</option>
+                        <option value="32" data-price="130">32 Photos — ₹130</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="passportBg">Sheet Border / Tint</label>
+                      <select id="passportBg">
+                        <option value="#dbeafe">Studio Sky Blue</option>
+                        <option value="#ffffff">Pure White</option>
+                        <option value="#e5e7eb">Light Passport Grey</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="passportPurpose">Size Standard</label>
+                      <select id="passportPurpose">
+                        <option value="Indian Passport / Aadhaar (3.5×4.5cm)">Passport / Aadhaar</option>
+                        <option value="Exam / College Form (3.5×4.5cm)">School / Exam Form</option>
+                        <option value="PAN / Stamp Size (2.5×3.5cm)">PAN / Stamp Size</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="passport-preview-wrap">
+                  <canvas id="passportCanvas" width="480" height="320" aria-label="Passport photo sheet preview"></canvas>
+                  <div class="passport-preview-caption" id="passportPreviewCaption">
+                    4×6 Glossy Print Sheet Preview • 16 Copies (₹80)
+                  </div>
+                </div>
+
+                <div class="passport-actions">
+                  <button type="button" id="downloadPassportBtn" class="btn btn-outline">
+                    ⬇️ Download Sheet
+                  </button>
+                  <button type="button" id="addPassportOrderBtn" class="btn btn-primary">
+                    ➕ Add Photo Print to Basket (₹80)
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ALL TYPES OF RECHARGE & BILL PAY -->
+        <section id="rechargeSection" class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">Instant Recharge Desk</span>
+                <h3>All Types of Recharge &amp; Village Utility Bills</h3>
+                <p>Mobile Prepaid, Postpaid, DTH TV, HESCOM Electricity (Athani), and FASTag — instant confirmation slip.</p>
+              </div>
+            </div>
+
+            <div class="recharge-layout">
+              <div class="card recharge-form-card">
+                <div class="recharge-type-tabs" id="rechargeTypeTabs">
+                  <button type="button" class="rch-tab active" data-type="Mobile Prepaid">📱 Mobile Prepaid</button>
+                  <button type="button" class="rch-tab" data-type="DTH Recharge">📡 DTH TV</button>
+                  <button type="button" class="rch-tab" data-type="Mobile Postpaid">📄 Postpaid</button>
+                  <button type="button" class="rch-tab" data-type="Electricity (HESCOM)">⚡ HESCOM Bill</button>
+                  <button type="button" class="rch-tab" data-type="FASTag">🚗 FASTag</button>
+                </div>
+
+                <form id="rechargeForm" class="stack-form">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="rechargeOperator">Operator / Provider</label>
+                      <select id="rechargeOperator"></select>
+                    </div>
+                    <div class="field">
+                      <label for="rechargeAccount" id="rechargeAccountLabel">10-Digit Mobile Number</label>
+                      <input type="text" id="rechargeAccount" placeholder="e.g., 9845012345" required />
+                    </div>
+                  </div>
+
+                  <div class="form-row-3">
+                    <div class="field">
+                      <label for="rechargeAmount">Amount (₹)</label>
+                      <input type="number" id="rechargeAmount" min="10" max="25000" value="299" required />
+                    </div>
+                    <div class="field">
+                      <label for="rechargeCustomerName">Customer Name</label>
+                      <input type="text" id="rechargeCustomerName" placeholder="Your name" />
+                    </div>
+                    <div class="field">
+                      <label for="rechargePayment">Payment Method</label>
+                      <select id="rechargePayment">
+                        <option value="UPI / PhonePe">UPI / PhonePe</option>
+                        <option value="Google Pay">Google Pay (GPay)</option>
+                        <option value="Cash at Counter">Cash at Counter</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <input type="hidden" id="rechargePlanLabel" value="1.5GB/day • 28 Days Unlimited" />
+
+                  <div class="recharge-actions">
+                    <button type="submit" class="btn btn-primary">
+                      ⚡ Complete Recharge &amp; Get Slip
+                    </button>
+                    <button type="button" id="addRechargeToCartBtn" class="btn btn-outline">
+                      ➕ Add to Grocery Basket
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="card recharge-plans-card">
+                <div class="card-head">
+                  <h4 id="plansCardTitle">Popular Karnataka Plans</h4>
+                  <span class="rate-chip">Click to Select</span>
+                </div>
+                <div id="plansList" class="plans-list"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. MY ORDERS, BILLS & RECEIPTS (Strictly scoped to logged-in customer) -->
+        <section id="trackSection" class="section section-tinted">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">Personal Bills &amp; Slips</span>
+                <h3 id="myOrdersHeading">My Orders, Bills &amp; Receipts</h3>
+                <p id="myOrdersSub">Only your own orders, print jobs, and recharge receipts are shown here.</p>
+              </div>
+            </div>
+
+            <div class="track-grid">
+              <div class="card">
+                <div class="card-head">
+                  <h4>🛍️ My Store &amp; Print Bills</h4>
+                </div>
+                <div id="publicOrdersList" class="activity-list"></div>
+              </div>
+              <div class="card">
+                <div class="card-head">
+                  <h4>⚡ My Recharge Receipts</h4>
+                </div>
+                <div id="publicRechargesList" class="activity-list"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- OWNER COUNTER / POS VIEW (Only accessible to Owner Alagond Galagali) -->
+      <main id="counterView" class="hidden">
+        <div class="container counter-container">
+          <div class="counter-header">
+            <div>
+              <span class="eyebrow">Owner Control Panel • Alagond Galagali</span>
+              <h2>Shree Guru Basav Kirani Store — Complete Owner Dashboard</h2>
+              <p>View all customer accounts, full order &amp; print details, payment methods, recharges, POS billing, and stock.</p>
+            </div>
+            <div class="counter-header-actions">
+              <button type="button" id="refreshStoreBtn" class="btn btn-outline">🔄 Refresh Data</button>
+            </div>
+          </div>
+
+          <!-- KPI Stats -->
+          <div class="stats-grid" id="counterStatsGrid"></div>
+
+          <!-- Counter Sub-tabs -->
+          <div class="counter-tabs">
+            <button type="button" class="counter-tab active" data-ctab="orders">📦 All Customer Orders &amp; Details</button>
+            <button type="button" class="counter-tab" data-ctab="customers">👥 Registered Customers</button>
+            <button type="button" class="counter-tab" data-ctab="pos">🧾 Quick Walk-in Bill (POS)</button>
+            <button type="button" class="counter-tab" data-ctab="recharges">⚡ All Recharges Log</button>
+            <button type="button" class="counter-tab" data-ctab="inventory">📋 Stock &amp; Add Product</button>
+          </div>
+
+          <!-- Tab 1: All Customer Orders & Details -->
+          <div id="ctab-orders" class="counter-panel">
+            <div id="counterOrdersList" class="counter-orders-grid"></div>
+          </div>
+
+          <!-- Tab 2: Registered Customers Directory -->
+          <div id="ctab-customers" class="counter-panel hidden">
+            <div class="card">
+              <div class="card-head">
+                <h4>👥 All Registered Customers</h4>
+                <span class="rate-chip">Owner Only</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Customer Name</th>
+                      <th>Mobile Number</th>
+                      <th>Village / Address</th>
+                      <th>Preferred Payment</th>
+                      <th>Orders</th>
+                      <th>Recharges</th>
+                      <th>Total Spent</th>
+                    </tr>
+                  </thead>
+                  <tbody id="counterCustomersTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Quick Walk-in POS Billing -->
+          <div id="ctab-pos" class="counter-panel hidden">
+            <div class="pos-grid">
+              <div class="card">
+                <div class="card-head">
+                  <h4>⚡ Quick Counter Bill Builder</h4>
+                </div>
+                <div class="stack-form">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="posProductSelect">Add Store Item</label>
+                      <select id="posProductSelect"></select>
+                    </div>
+                    <div class="field">
+                      <label for="posProductQty">Qty</label>
+                      <div class="inline-add-row">
+                        <input type="number" id="posProductQty" min="1" value="1" />
+                        <button type="button" id="posAddCatalogBtn" class="btn btn-primary">Add</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <hr class="divider" />
+                  <div class="muted-small"><strong>Or add custom service / loose kirana item:</strong></div>
+                  <div class="form-row-3">
+                    <div class="field">
+                      <label for="posCustomName">Item / Service Name</label>
+                      <input type="text" id="posCustomName" placeholder="e.g., Loose Jaggery 1kg / Xerox" />
+                    </div>
+                    <div class="field">
+                      <label for="posCustomPrice">Rate (₹)</label>
+                      <input type="number" id="posCustomPrice" min="1" placeholder="50" />
+                    </div>
+                    <div class="field">
+                      <label for="posCustomQty">Qty</label>
+                      <div class="inline-add-row">
+                        <input type="number" id="posCustomQty" min="1" value="1" />
+                        <button type="button" id="posAddCustomBtn" class="btn btn-secondary">Add</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-head">
+                  <h4>🧾 Current Counter Receipt</h4>
+                  <button type="button" id="posClearBtn" class="btn btn-ghost">Clear</button>
+                </div>
+                <div id="posItemsList" class="pos-items-list"></div>
+                <div class="pos-checkout-box">
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="posCustomerName">Customer Name</label>
+                      <input type="text" id="posCustomerName" value="Walk-in Customer" />
+                    </div>
+                    <div class="field">
+                      <label for="posPaymentMethod">Payment</label>
+                      <select id="posPaymentMethod">
+                        <option value="Cash on Counter">Cash on Counter</option>
+                        <option value="UPI / PhonePe">UPI / PhonePe</option>
+                        <option value="Khata (Village Credit)">Khata (Village Credit)</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="pos-total-row">
+                    <span>Bill Total</span>
+                    <strong id="posTotalDisplay">₹0</strong>
+                  </div>
+                  <button type="button" id="posCompleteBillBtn" class="btn btn-primary btn-full">
+                    ✅ Save &amp; Print Counter Bill
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Recharges Log -->
+          <div id="ctab-recharges" class="counter-panel hidden">
+            <div class="card">
+              <div class="card-head">
+                <h4>⚡ All Recharges &amp; Utility Payments</h4>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Service</th>
+                      <th>Operator</th>
+                      <th>Number / ID</th>
+                      <th>Plan</th>
+                      <th>Amount</th>
+                      <th>Customer</th>
+                      <th>Payment</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="counterRechargesTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Inventory & Add Product -->
+          <div id="ctab-inventory" class="counter-panel hidden">
+            <div class="inventory-layout">
+              <div class="card">
+                <div class="card-head">
+                  <h4>➕ Add New Store Product</h4>
+                </div>
+                <form id="addProductForm" class="stack-form">
+                  <div class="field">
+                    <label for="newProdName">Product Name (English)</label>
+                    <input type="text" id="newProdName" placeholder="e.g., Jaggery (Bella) 1kg" required />
+                  </div>
+                  <div class="field">
+                    <label for="newProdKannada">Kannada Name</label>
+                    <input type="text" id="newProdKannada" placeholder="e.g., ಬೆಲ್ಲ (1 ಕೆ.ಜಿ)" />
+                  </div>
+                  <div class="form-row-2">
+                    <div class="field">
+                      <label for="newProdCategory">Category</label>
+                      <select id="newProdCategory">
+                        <option value="grocery">Family Grocery</option>
+                        <option value="student">Student Item</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="newProdSubcat">Subcategory</label>
+                      <input type="text" id="newProdSubcat" placeholder="Staples / Writing" value="Daily Use" />
+                    </div>
+                  </div>
+                  <div class="form-row-3">
+                    <div class="field">
+                      <label for="newProdUnit">Unit</label>
+                      <input type="text" id="newProdUnit" placeholder="1 kg / 1 Pack" value="1 Unit" />
+                    </div>
+                    <div class="field">
+                      <label for="newProdPrice">Price (₹)</label>
+                      <input type="number" id="newProdPrice" min="1" required />
+                    </div>
+                    <div class="field">
+                      <label for="newProdStock">Opening Stock</label>
+                      <input type="number" id="newProdStock" min="0" value="30" required />
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-full">Save Product to Store</button>
+                </form>
+              </div>
+
+              <div class="card">
+                <div class="card-head">
+                  <h4>📦 Live Inventory</h4>
+                </div>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Item</th>
+                        <th>Category</th>
+                        <th>Unit</th>
+                        <th>Price (₹)</th>
+                        <th>Stock</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="inventoryTableBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Shree Guru Basav Kirani Store</strong> — ಶ್ರೀ ಗುರು ಬಸವ ಕಿರಾಣಿ ಸ್ಟೋರ್ (Owner: Alagond Galagali)<br />
+          <span>Main Road, Ghatanatti Village, Athani Taluk, Belagavi District, Karnataka - 591248</span>
+        </div>
+        <div class="footer-services">
+          Kirana Groceries • Student Stationery • Xerox • Passport Photo • Color/B&amp;W Print • All Recharges
+        </div>
+      </div>
+    </footer>
+
+    <!-- SLIDE-OVER CART & CHECKOUT DRAWER -->
+    <div id="cartOverlay" class="drawer-overlay hidden"></div>
+    <aside id="cartDrawer" class="cart-drawer hidden" aria-label="Shopping Basket">
+      <div class="drawer-head">
+        <h3>🛍️ Your Store Basket</h3>
+        <button type="button" id="closeCartBtn" class="icon-close" aria-label="Close basket">✕</button>
+      </div>
+
+      <div id="cartItemsContainer" class="drawer-body"></div>
+
+      <div class="drawer-footer">
+        <form id="checkoutForm" class="stack-form">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="custName">Customer Name *</label>
+              <input type="text" id="custName" required />
+            </div>
+            <div class="field">
+              <label for="custPhone">Mobile Number *</label>
+              <input type="tel" id="custPhone" required />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="deliveryType">Pickup / Delivery</label>
+              <select id="deliveryType">
+                <option value="Counter Pickup">Counter Pickup (Ready in 10 mins)</option>
+                <option value="Home Delivery (Ghatanatti)">Home Delivery (Ghatanatti Village)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="paymentMethod">Payment Method</label>
+              <select id="paymentMethod">
+                <option value="UPI / PhonePe">UPI / PhonePe</option>
+                <option value="Google Pay">Google Pay (GPay)</option>
+                <option value="Cash on Counter / Delivery">Cash on Counter / Delivery</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="upiPayHint" class="upi-hint-box">
+            Pay via UPI to <strong>9980360806@ybl</strong> (Alagond Galagali) &amp; enter optional Txn/UTR ref below, or pay at counter.
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="custAddress">Village Address / Landmark</label>
+              <input type="text" id="custAddress" placeholder="e.g., Near Govt School, Ghatanatti" />
+            </div>
+            <div class="field">
+              <label for="paymentRef">UPI Ref / Note (Optional)</label>
+              <input type="text" id="paymentRef" placeholder="e.g., PhonePe UTR / Note" />
+            </div>
+          </div>
+
+          <div class="checkout-total-row">
+            <span>Total Payable</span>
+            <strong id="drawerTotalAmount">₹0</strong>
+          </div>
+          <button type="submit" id="placeOrderBtn" class="btn btn-primary btn-full">
+            ✅ Place Order &amp; Generate Bill
+          </button>
+        </form>
+      </div>
+    </aside>
+
+    <!-- RECEIPT MODAL -->
+    <div id="receiptModalOverlay" class="modal-overlay hidden">
+      <div class="modal-card receipt-modal">
+        <div class="modal-head">
+          <h3>🧾 Official Store Bill &amp; Receipt</h3>
+          <button type="button" id="closeReceiptBtn" class="icon-close">✕</button>
+        </div>
+        <div id="receiptContent" class="receipt-paper"></div>
+        <div class="modal-actions">
+          <button type="button" id="printReceiptBtn" class="btn btn-outline">🖨️ Print Bill / Receipt</button>
+          <button type="button" id="doneReceiptBtn" class="btn btn-primary">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "shree-guru-basav-kirani-store",
+  "version": "1.0.0",
+  "description": "Web application for Shree Guru Basav Kirani Store, Ghatanatti Village, Athani Taluk — Groceries, Student Stationery, Xerox, Color & B/W Print, Passport Photos, and All Recharges.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
